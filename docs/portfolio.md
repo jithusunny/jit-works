@@ -40,8 +40,8 @@ Keep width/height attributes and responsive sources accurate; do not enlarge a s
 claim more detail. Font licence notices sit beside the local font files. Swishbook’s wordmark and the embedded menu share the local Inter font. Its blue mark and product destination follow [swishbook.app](https://swishbook.app/).
 
 The media dialog uses the largest comfortable viewport area, a nearby caption and one close
-button. Escape or the backdrop closes it and returns focus. Left/right arrows cycle only the
-current collage, project or service group. Different projects must not share a gallery.
+button. Escape or the backdrop closes it and returns focus. [Left/right arrows](design-system.md#4-screens) never leave the current
+collage, project, collaboration example or service group. Each project has its own gallery.
 
 ## Interactive samples
 
